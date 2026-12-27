@@ -1,131 +1,103 @@
-<h1 align="center">Hi 👋, I'm Rishi Ravula</h1>
-<h3 align="center">AI/LLM/MLOps Engineer | Software Engineer | Cloud Architect</h3>
-
-<p align="center">
-Passionate about leveraging artificial intelligence to build scalable, innovative solutions that make a real-world impact. (And I've done so already 😉)
-</p>
-
----
-
-### 🤖 What I'm Currently Working On
-- Working at Coinbase :)
-
----
-
-### 🛠️ About Me
-
-- 🏫 **Education**: Graduated from **Duke University** with a degree in **Electrical & Computer Engineering and Computer Science**.
-
-- 🌱 **Currently Exploring**: Deep diving into **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, and **AI safety protocols** in  large-scale AI systems.
-
-- 💼 **Professional Experience**:
-  - **Capital One**:
-    - Optimized real-time ML fraud detection systems, reducing latency by **70%** using **ElastiCache/Redis**.
-    - Spearheaded the integration of **vector databases** for low-latency access in distributed systems.
-    - Managed LLM projects with guardrailed **LLaMa 3.1**, achieving **90% accuracy** and reducing bias by **37%**.
-    - Led a team to victory in the **Capital One Enterprise-Wide Hackathon**, developing a RAG-powered Slack/VSCode agent that will boost search productivity by **80%** and impact over **30,000+** employees.
-  - **Natter**:
-    - Architected high-resilience, event-driven distributed systems for **10,000+ concurrent users**.
-    - Developed fine-tuned, open-source LLMs utilizing zero-shot learning and novel embedding techniques.
-    - Increased user engagement by **40%** through AI-driven user matching and predictive analytics.
-  - **Tuned Systems Inc.**:
-    - Created a high-frequency trading alert system with low-latency routing, achieving an **85% success rate** in client-facing trades.
-    - Implemented optimization algorithms and trade execution logic using **TypeScript**, **GraphQL**, and **SQL**.
-
-- 🔭 **Sold Projects**:
-  - **AI Celebrity Replica**:
-    - Fine-tuned **Phi-3** and **Mistral 8B** models for celebrity emulation.
-    - Improved response accuracy by **40%** using **LangFuse**, **PostgreSQL**, and **Tavily**.
-    - Orchestrated AWS services for **99.9% uptime**, enabling retrieval-augmented generation.
-
-- 🏆 **Achievements**:
-  - **AWS Certified Solutions Architect Associate**
-  - **HackDuke 2021 Health Sector Winner**
-  - **Capital One Innovation Day Winner**
-  - **AWS InCommunities Scholar**
-
-- 💬 **Ask Me About**: LLMs, Distributed Systems, Cloud Architecture, AI Ethics, and Machine Learning Engineering.
-
-- 📫 **How to Reach Me**: [rishi.ravula@duke.edu](mailto:rishi.ravula@duke.edu)
-
-- ⚡ **Fun Fact**: I play **seven different instruments**!
-
----
-
-### 🌐 Connect with Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Rishi Ravula, AI Research Software Engineer at Google Cloud Security" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/rishi-ravula/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
+  <a href="https://rishiravula.fyi">rishiravula.fyi</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/rishi-ravula/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RishiRavula/MyResume/blob/main/Rishi_Ravula_Resume.pdf">Curriculum Vitae</a> &nbsp;·&nbsp;
+  <a href="mailto:rishi.ravula@gmail.com">rishi.ravula@gmail.com</a>
+</p>
+
+### Research & engineering
+
+Applied AI research and production systems at **Google Cloud Security**:
+
+- Fine-tuning LLMs and small language models for security reasoning
+- Designing token-efficient input representations and caching strategies
+- Building leakage-free evaluation suites and reproducible benchmarks
+- Architecting observable, fault-tolerant production systems for multi-step agents
+
+---
+
+### Experience
+
+**Google** · *AI Research Software Engineer, Cloud Security*
+- Applied AI research across security fine-tuning, token-efficient inputs, leakage-free evals, and production LLM/SLM agentic systems.
+
+**Coinbase** · *Software Engineer, Payment Platform*
+- Architected **40+ per-service LLM agents**, cutting production triage time by **75%** and shipping **100+ payment platform features**.
+- Built an internal code-intelligence index across **2,700+ repositories** for **3,000+ engineers**.
+- Founded Paygent, cutting new agent onboarding from **two weeks to two days**.
+- Built CBGuard, an execution circuit-breaker and observability layer that reduced agent failures by **72%**.
+
+**Capital One** · *Senior Associate Software Engineer*
+- Built MCP-based LLM monitoring agents for production observability.
+- Engineered low-latency DynamoDB APIs handling **60K+ QPS** across **400+ datasets** (**$1M+** in data monetization).
+- Automated disaster-recovery data loading, cutting recovery time by **90%**.
+- Placed **1st of 700** in the enterprise hackathon with a RAG Slack and VSCode agent deployed to **30,000+ employees**.
+
+**Natter** · *Software Engineer*
+- Built event-driven video infrastructure for **10,000+ concurrent users**.
+- Fine-tuned open-source LLMs for user matching, lifting engagement by **40%**.
+
+**Tuned** · *Software Engineering Intern*
+- Engineered low-latency trading alert routing (Kotlin, TypeScript, GraphQL) with an **85% execution success rate** across **1M+ trades** and **$6B+ in volume**.
+
+---
+
+### Selected work
+
+- [AI Celebrity Replica](https://github.com/RishiRavula/AI-Celebrity) · Fine-tuned Phi-3 and Mistral 8B with RAG and LangFuse observability on AWS (**99.9% uptime**, **+40% accuracy**). Acquired for **six figures** by Sensay.
+- Promptful.ai · Go and TypeScript evaluation workbench for side-by-side LLM benchmarking and local Hugging Face fine-tuning with TRL.
+- [RustBoy](https://github.com/RishiRavula/RustBoy) · Game Boy emulator written from scratch in Rust.
+- [Graphics Engine](https://github.com/RishiRavula/Graphics-Engine) & [5-Stage Pipelined Processor](https://github.com/RishiRavula/5-Stage-Pipelined-Processor) · C++ software renderer and 32-bit Verilog CPU with hazard detection and forwarding.
+
+---
+
+### Technical stack
+
+<sub><strong>LANGUAGES</strong></sub><br/>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="Go" title="Go" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" title="Rust" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin" title="Kotlin" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" width="26" height="26" />
+</p>
+
+<sub><strong>AI, FINE-TUNING &amp; OBSERVABILITY</strong></sub><br/>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" title="Hugging Face / TRL" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/langchain/2DD4BF" alt="LangChain" title="LangChain" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/langgraph/14B8A6" alt="LangGraph" title="LangGraph" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/langfuse/langfuse/main/web/public/icon.svg" alt="Langfuse" title="Langfuse" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol/6366F1" alt="MCP" title="Model Context Protocol (MCP)" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="26" height="26" />
+</p>
+
+<sub><strong>INFRASTRUCTURE &amp; DATA</strong></sub><br/>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="AWS" title="AWS" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL / pgvector" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dynamodb/dynamodb-original.svg" alt="DynamoDB" title="DynamoDB" width="26" height="26" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL" title="GraphQL" width="26" height="26" />
 </p>
 
 ---
 
-### 💻 Languages and Tools
+### Education & notes
 
-<p align="left">
-  <!-- Programming Languages -->
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-  </a>
-  <a href="https://kotlinlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="Kotlin" width="40" height="40"/>
-  </a>
-  <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" width="40" height="40"/>
-  </a>
-  <a href="https://www.javascript.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  </a>
-  <!-- Tools and Technologies -->
-  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer">
-  <img src="https://th.bing.com/th/id/OIP.sMZCkjIpLsacbrRY0H9NMgHaHa?rs=1&pid=ImgDetMain" alt="Kubernetes" width="40" height="40"/>
-  </a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="40" height="40"/>
-  </a>
-  <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="40" height="40"/>
-  </a>
-  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/>
-  </a>
-  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" height="40"/>
-  </a>
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/>
-  </a>
-  <a href="https://graphql.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="GraphQL" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-  </a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer">
-    <img src="https://user-images.githubusercontent.com/50221806/86498222-c4c12800-bd39-11ea-9709-160ad4ba63e1.png" alt="NumPy" width="40" height="40"/>
-  </a>
-  <a href="https://www.mistral.ai/" target="_blank" rel="noreferrer">
-    <img src="https://th.bing.com/th/id/OIP.imjamss6oNFwDwBjyzXoQQHaEv?rs=1&pid=ImgDetMain" alt="Mistral" width="40" height="40"/>
-  </a>
-</p>
-
-
----
-
-Feel free to reach out if you're interested in collaborating on AI projects or just want to chat about the latest advancements in technology!
-
----
+- **Duke University** · B.S.E. in Electrical & Computer Engineering and Computer Science
+- AWS Certified Solutions Architect Associate · HackDuke Health Sector Winner (**1 of 300**)
+- Plays seven instruments ([Schubert quartet recording](https://github.com/RishiRavula/String-Quartet-No.-10-Sherbert-Demo))
