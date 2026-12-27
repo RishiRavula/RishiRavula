@@ -100,4 +100,4 @@ Applied AI research and production systems at **Google Cloud Security**:
 
 - **Duke University** · B.S.E. in Electrical & Computer Engineering and Computer Science
 - AWS Certified Solutions Architect Associate · HackDuke Health Sector Winner (**1 of 300**)
-- Plays seven instruments ([Schubert quartet recording](https://github.com/RishiRavula/String-Quartet-No.-10-Sherbert-Demo))
+- Can play seven instruments! ([Schubert quartet recording](https://github.com/RishiRavula/String-Quartet-No.-10-Sherbert-Demo))
