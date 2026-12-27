@@ -56,7 +56,7 @@
 
 ### 🚀 Selected Work
 
-- **[AI Celebrity Replica](https://github.com/RishiRavula/AI-Celebrity)** · Fine-tuned Phi-3 and Mistral 8B with RAG and LangFuse observability on AWS (**99.9% uptime**, **+40% accuracy**). Acquired for **six figures** by Sensay.
+- **[AI Celebrity Replica](https://github.com/RishiRavula/AI-Celebrity)** · Fine-tuned Phi-3 and Mistral 8B with RAG and LangFuse observability on AWS (**99.9% uptime**, **+40% accuracy**). Acquired by Sensay.
 - **Promptful.ai** · Go and TypeScript evaluation workbench for side-by-side LLM benchmarking and local Hugging Face fine-tuning with TRL.
 - **[RustBoy](https://github.com/RishiRavula/RustBoy)** · Game Boy emulator written from scratch in Rust.
 - **[Graphics Engine](https://github.com/RishiRavula/Graphics-Engine)** & **[5-Stage Pipelined Processor](https://github.com/RishiRavula/5-Stage-Pipelined-Processor)** · C++ software renderer and 32-bit Verilog CPU with hazard detection and forwarding.
