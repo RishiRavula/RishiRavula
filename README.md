@@ -7,7 +7,7 @@
 <p align="left">
   <a href="https://rishiravula.fyi">rishiravula.fyi</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/rishi-ravula/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/RishiRavula/MyResume/blob/main/Rishi_Ravula_Resume.pdf">Curriculum Vitae</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RishiRavula/MyResume/blob/main/Rishi_Ravula_Resume.pdf">Resume</a> &nbsp;·&nbsp;
   <a href="mailto:rishi.ravula@gmail.com">rishi.ravula@gmail.com</a>
 </p>
 
