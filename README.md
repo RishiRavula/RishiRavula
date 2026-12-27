@@ -1,28 +1,34 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Rishi Ravula, AI Research Software Engineer at Google Cloud Security" src="./assets/banner-dark.svg" width="100%" />
-</picture>
+<div align="center">
 
-<p align="left">
-  <a href="https://rishiravula.fyi">rishiravula.fyi</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/rishi-ravula/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/RishiRavula/MyResume/blob/main/Rishi_Ravula_Resume.pdf">Resume</a> &nbsp;·&nbsp;
-  <a href="mailto:rishi.ravula@gmail.com">rishi.ravula@gmail.com</a>
+# Hi 👋, I'm Rishi Ravula
+
+**AI Research Software Engineer @ Google Cloud Security · New York, NY**
+
+*Applied AI research, security fine-tuning, token-efficient inputs, evals & benchmarks, and production agentic systems.*
+
+<br/>
+
+<p>
+  <a href="https://rishiravula.fyi"><img src="https://img.shields.io/badge/Website-0D9488?style=for-the-badge" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/rishi-ravula/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://github.com/RishiRavula/MyResume/blob/main/Rishi_Ravula_Resume.pdf"><img src="https://custom-icon-badges.demolab.com/badge/Resume-4F46E5?style=for-the-badge" alt="Resume" /></a>
+  <a href="mailto:rishi.ravula@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### Research & engineering
+</div>
 
-Applied AI research and production systems at **Google Cloud Security**:
+---
+
+### 🔬 Research & Engineering Focus
 
 - Fine-tuning LLMs and small language models for security reasoning
-- Designing token-efficient input representations and caching strategies
+- Designing token-efficient input representations and prompt caching strategies
 - Building leakage-free evaluation suites and reproducible benchmarks
 - Architecting observable, fault-tolerant production systems for multi-step agents
 
 ---
 
-### Experience
+### 💼 Experience
 
 **Google** · *AI Research Software Engineer, Cloud Security*
 - Applied AI research across security fine-tuning, token-efficient inputs, leakage-free evals, and production LLM/SLM agentic systems.
@@ -48,56 +54,39 @@ Applied AI research and production systems at **Google Cloud Security**:
 
 ---
 
-### Selected work
+### 🚀 Selected Work
 
-- [AI Celebrity Replica](https://github.com/RishiRavula/AI-Celebrity) · Fine-tuned Phi-3 and Mistral 8B with RAG and LangFuse observability on AWS (**99.9% uptime**, **+40% accuracy**). Acquired for **six figures** by Sensay.
-- Promptful.ai · Go and TypeScript evaluation workbench for side-by-side LLM benchmarking and local Hugging Face fine-tuning with TRL.
-- [RustBoy](https://github.com/RishiRavula/RustBoy) · Game Boy emulator written from scratch in Rust.
-- [Graphics Engine](https://github.com/RishiRavula/Graphics-Engine) & [5-Stage Pipelined Processor](https://github.com/RishiRavula/5-Stage-Pipelined-Processor) · C++ software renderer and 32-bit Verilog CPU with hazard detection and forwarding.
-
----
-
-### Technical stack
-
-<sub><strong>LANGUAGES</strong></sub><br/>
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="Go" title="Go" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" title="Rust" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin" title="Kotlin" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" width="26" height="26" />
-</p>
-
-<sub><strong>AI, FINE-TUNING &amp; OBSERVABILITY</strong></sub><br/>
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" title="Hugging Face / TRL" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/langchain/2DD4BF" alt="LangChain" title="LangChain" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/langgraph/14B8A6" alt="LangGraph" title="LangGraph" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/langfuse/langfuse/main/web/public/icon.svg" alt="Langfuse" title="Langfuse" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/modelcontextprotocol/6366F1" alt="MCP" title="Model Context Protocol (MCP)" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="26" height="26" />
-</p>
-
-<sub><strong>INFRASTRUCTURE &amp; DATA</strong></sub><br/>
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="AWS" title="AWS" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL / pgvector" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dynamodb/dynamodb-original.svg" alt="DynamoDB" title="DynamoDB" width="26" height="26" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL" title="GraphQL" width="26" height="26" />
-</p>
+- **[AI Celebrity Replica](https://github.com/RishiRavula/AI-Celebrity)** · Fine-tuned Phi-3 and Mistral 8B with RAG and LangFuse observability on AWS (**99.9% uptime**, **+40% accuracy**). Acquired for **six figures** by Sensay.
+- **Promptful.ai** · Go and TypeScript evaluation workbench for side-by-side LLM benchmarking and local Hugging Face fine-tuning with TRL.
+- **[RustBoy](https://github.com/RishiRavula/RustBoy)** · Game Boy emulator written from scratch in Rust.
+- **[Graphics Engine](https://github.com/RishiRavula/Graphics-Engine)** & **[5-Stage Pipelined Processor](https://github.com/RishiRavula/5-Stage-Pipelined-Processor)** · C++ software renderer and 32-bit Verilog CPU with hazard detection and forwarding.
 
 ---
 
-### Education & notes
+### ⚡ Tech Stack
+
+<div align="center">
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,go,ts,cpp,rust,kotlin,java&perline=7" alt="Languages" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,fastapi,gcp,aws,docker,kubernetes,terraform,postgres,redis,dynamodb,graphql&perline=11" alt="AI, Cloud, and Data Infrastructure" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/LangChain-0F766E?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangFuse-7C3AED?style=for-the-badge&logoColor=white" alt="LangFuse" />
+  <img src="https://img.shields.io/badge/MCP-6366F1?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+</p>
+
+</div>
+
+---
+
+### 🎓 Education & Beyond
 
 - **Duke University** · B.S.E. in Electrical & Computer Engineering and Computer Science
-- AWS Certified Solutions Architect Associate · HackDuke Health Sector Winner (**1 of 300**)
-- Can play seven instruments! ([Schubert quartet recording](https://github.com/RishiRavula/String-Quartet-No.-10-Sherbert-Demo))
+- **Certifications & Awards** · AWS Certified Solutions Architect Associate · HackDuke Health Sector Winner (**1 of 300**)
+- **Music** · I play **seven instruments** ([Schubert String Quartet No. 10 recording](https://github.com/RishiRavula/String-Quartet-No.-10-Sherbert-Demo))
